@@ -1,217 +1,216 @@
-Total servers: 31138
-Countries scraped: 210
-Well-known providers added: 44
+Total servers: 30720
+Countries scraped: 209
+Well-known providers added: 43
 Excluded (allowed): 0
 Source: publicdns.info
 
 Per-country breakdown:
   AD: 19
-  AE: 61
-  AF: 88
+  AE: 59
+  AF: 97
   AG: 17
   AI: 6
-  AL: 90
-  AM: 93
-  AO: 167
-  AR: 140
+  AL: 87
+  AM: 95
+  AO: 170
+  AR: 138
   AS: 8
-  AT: 96
-  AU: 245
+  AT: 94
+  AU: 239
   AW: 7
   AX: 11
-  AZ: 112
-  BA: 87
-  BB: 41
-  BD: 349
-  BE: 144
-  BF: 96
-  BG: 133
+  AZ: 111
+  BA: 86
+  BB: 43
+  BD: 369
+  BE: 142
+  BF: 95
+  BG: 125
   BH: 111
-  BI: 29
-  BJ: 101
+  BI: 31
+  BJ: 102
   BL: 10
   BN: 29
-  BO: 106
-  BR: 430
+  BO: 108
+  BR: 419
   BS: 56
-  BT: 58
-  BW: 110
-  BY: 111
-  BZ: 153
-  CA: 766
-  CD: 84
-  CF: 4
-  CG: 60
-  CH: 133
+  BT: 57
+  BW: 111
+  BY: 107
+  BZ: 148
+  CA: 754
+  CD: 83
+  CG: 58
+  CH: 132
   CI: 94
   CK: 8
-  CL: 67
-  CM: 96
-  CN: 178
-  CO: 260
-  CR: 122
-  CU: 30
-  CV: 30
-  CW: 37
-  CY: 144
-  CZ: 170
-  DE: 947
+  CL: 70
+  CM: 94
+  CN: 180
+  CO: 269
+  CR: 125
+  CU: 31
+  CV: 31
+  CW: 38
+  CY: 142
+  CZ: 167
+  DE: 934
   DK: 155
   DM: 12
   DO: 96
   DZ: 104
-  EC: 113
+  EC: 114
   EE: 214
   EG: 62
-  ES: 171
-  ET: 15
-  FI: 141
-  FJ: 42
+  ES: 169
+  ET: 18
+  FI: 136
+  FJ: 44
   FK: 3
   FO: 17
-  FR: 1396
-  GA: 21
-  GB: 653
+  FR: 1385
+  GA: 22
+  GB: 645
   GD: 13
-  GE: 54
-  GF: 44
-  GH: 174
+  GE: 58
+  GF: 43
+  GH: 176
   GI: 51
-  GL: 9
+  GL: 10
   GM: 24
-  GN: 30
-  GP: 61
+  GN: 29
+  GP: 60
   GQ: 41
-  GR: 71
-  GT: 119
-  GU: 36
+  GR: 70
+  GT: 117
+  GU: 33
   GW: 7
-  GY: 35
-  HK: 275
-  HN: 105
-  HR: 62
-  HT: 35
-  HU: 103
-  ID: 230
-  IE: 160
-  IL: 63
-  IN: 236
-  IQ: 87
-  IR: 164
+  GY: 34
+  HK: 268
+  HN: 103
+  HR: 60
+  HT: 34
+  HU: 96
+  ID: 213
+  IE: 159
+  IL: 66
+  IN: 234
+  IQ: 83
+  IR: 165
   IS: 224
-  IT: 235
+  IT: 226
   JM: 74
-  JO: 145
-  JP: 245
-  KE: 116
-  KG: 101
-  KH: 160
+  JO: 144
+  JP: 242
+  KE: 120
+  KG: 100
+  KH: 154
   KM: 8
-  KR: 234
-  KW: 168
-  KZ: 122
-  LA: 119
-  LB: 84
+  KR: 231
+  KW: 167
+  KZ: 118
+  LA: 121
+  LB: 82
   LC: 14
-  LI: 109
-  LK: 68
-  LS: 35
-  LT: 105
+  LI: 107
+  LK: 66
+  LS: 36
+  LT: 101
   LU: 215
-  LV: 71
-  LY: 100
-  MA: 87
+  LV: 68
+  LY: 98
+  MA: 91
   MC: 14
-  MD: 44
-  ME: 66
+  MD: 43
+  ME: 65
   MF: 4
   MG: 26
-  MK: 219
-  ML: 62
-  MM: 213
-  MN: 108
-  MO: 38
-  MQ: 43
-  MR: 25
-  MT: 87
-  MU: 93
-  MV: 49
-  MW: 76
-  MX: 299
+  MK: 204
+  ML: 63
+  MM: 203
+  MN: 113
+  MO: 34
+  MQ: 42
+  MR: 26
+  MT: 86
+  MU: 94
+  MV: 48
+  MW: 79
+  MX: 302
   MY: 124
-  MZ: 120
+  MZ: 117
   NA: 63
-  NC: 80
-  NE: 40
+  NC: 81
+  NE: 39
   NF: 6
-  NG: 84
-  NI: 161
-  NL: 598
-  NO: 86
-  NP: 180
-  NZ: 132
-  OM: 123
-  PA: 82
-  PE: 90
-  PF: 27
-  PG: 96
-  PH: 205
-  PK: 54
-  PL: 298
-  PR: 87
+  NG: 83
+  NI: 165
+  NL: 604
+  NO: 84
+  NP: 176
+  NZ: 131
+  OM: 125
+  PA: 77
+  PE: 83
+  PF: 29
+  PG: 97
+  PH: 203
+  PK: 53
+  PL: 277
+  PR: 88
   PS: 81
-  PT: 67
-  PY: 100
+  PT: 55
+  PY: 97
   QA: 110
-  RE: 87
-  RO: 151
-  RS: 97
-  RU: 1183
+  RE: 86
+  RO: 148
+  RS: 90
+  RU: 1102
   RW: 83
-  SA: 69
-  SB: 16
-  SC: 152
-  SD: 29
-  SE: 247
-  SG: 307
-  SI: 141
-  SK: 73
+  SA: 71
+  SB: 17
+  SC: 151
+  SD: 27
+  SE: 232
+  SG: 301
+  SI: 139
+  SK: 75
   SL: 13
   SM: 31
-  SN: 62
-  SO: 35
-  SR: 39
-  SS: 22
+  SN: 61
+  SO: 34
+  SR: 38
+  SS: 21
   SV: 190
-  SY: 10
+  SY: 9
   SZ: 29
   TC: 5
-  TD: 9
+  TD: 10
   TG: 46
-  TH: 151
-  TJ: 120
-  TL: 35
+  TH: 141
+  TJ: 117
+  TL: 34
   TM: 15
   TN: 71
   TO: 19
-  TR: 100
-  TT: 100
-  TW: 172
-  TZ: 210
-  UA: 171
-  UG: 177
-  US: 5928
+  TR: 96
+  TT: 96
+  TW: 165
+  TZ: 206
+  UA: 164
+  UG: 178
+  US: 5888
   UY: 111
-  UZ: 124
+  UZ: 123
   VC: 1
-  VE: 55
-  VG: 95
+  VE: 56
+  VG: 97
   VI: 17
-  VN: 128
-  VU: 30
-  XK: 88
-  YE: 14
+  VN: 114
+  VU: 29
+  XK: 84
+  YE: 11
   YT: 1
-  ZA: 412
-  ZM: 64
-  ZW: 113
+  ZA: 397
+  ZM: 61
+  ZW: 116
